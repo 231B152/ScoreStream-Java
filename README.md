@@ -1,9 +1,10 @@
 # ScoreStream-Java
 A real-time leaderboard system built with Java + WebSocket. Instantly updates ranks, supports global/friends/daily leaderboards, and includes gamification features like badges, streaks, and analytics. Perfect for games, hackathons, and competitions.
-https://img.shields.io/badge/build-passing-brightgreen
-https://img.shields.io/badge/license-MIT-blue
-https://img.shields.io/github/stars/yourusername/ScoreStream-Java?style=social
-https://img.shields.io/github/forks/yourusername/ScoreStream-Java?style=social
+
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![GitHub Stars](https://img.shields.io/github/stars/231B152/ScoreStream-Java?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/231B152/ScoreStream-Java?style=social)
 
 # Overview
 ScoreStream-Java is a real-time leaderboard system designed for games, hackathons, competitions, and productivity apps. It updates scores instantly using WebSocket, supports multiple leaderboard modes, and includes gamification features like badges and streaks.
@@ -22,7 +23,7 @@ ScoreStream-Java is a real-time leaderboard system designed for games, hackathon
 - Frontend: AI-generated UI (Stitch AI) + optional React integration
 - Deployment: Docker, GitHub Actions CI/CD
 
-❁ Installation
+# Installation
 # Clone the repo
 git clone https://github.com/231B152/ScoreStream-Java.git
 
@@ -32,17 +33,17 @@ cd ScoreStream-Java
 # Build and run
 mvn spring-boot:run
 
-✿ Contributing
+# ✿Contributing
 Contributions are welcome!
 - Fork the repo
 - Create a feature branch
 - Submit a pull request
 Check out CONTRIBUTING.md for guidelines.
 
-§ License
+# §License
 This project is licensed under the MIT License – free to use, modify, and share.
 
- ✪ Roadmap
+ # ✪Roadmap
 - [ ] Add mobile app integration (Android)
 - [ ] Implement friend system with invites
 - [ ] Add push notifications for rank changes
